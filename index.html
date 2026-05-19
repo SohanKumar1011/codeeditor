@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Code Editor — Online IDE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800;900&family=IBM+Plex+Mono:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div id="topbar">
+    <div id="logo-bar">⌨️ Code Editor</div>
+    <select id="lang-select">
+      <option value="javascript">JavaScript</option>
+      <option value="python">Python</option>
+      <option value="html">HTML</option>
+      <option value="java">Java</option>
+      <option value="c">C / C++</option>
+      <option value="sql">SQL</option>
+    </select>
+    <div class="font-ctrl">
+      <button id="font-down">−</button>
+      <span id="font-disp">14px</span>
+      <button id="font-up">+</button>
+    </div>
+    <div class="t-spacer"></div>
+    <button id="btn-theme">☀ Light</button>
+    <button id="btn-clear-out">Clear</button>
+    <button id="btn-run">▶ Run</button>
+  </div>
+
+  <!-- TAB BAR -->
+  <div id="tab-bar">
+    <div class="etab active" id="tab-js">main.js</div>
+    <div class="etab" id="tab-py">algo.py</div>
+    <div class="etab" id="tab-html">index.html</div>
+  </div>
+
+  <!-- EDITOR + OUTPUT -->
+  <div id="editor-main">
+
+    <!-- LEFT: Editor -->
+    <div id="editor-col">
+      <div id="editor-wrap">
+        <div id="line-nums">1</div>
+        <textarea id="code-input" spellcheck="false"></textarea>
+      </div>
+      <div id="editor-status">
+        <span id="stat-ln">Ln 1</span>
+        <span id="stat-col">Col 1</span>
+        <span id="stat-chars">0 chars</span>
+        <span id="stat-lines">1 line</span>
+        <span style="margin-left:auto" id="stat-lang">JavaScript · UTF-8</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: Output -->
+    <div id="output-col">
+      <div id="output-header">
+        <div id="status-dot"></div>
+        Output
+      </div>
+      <div id="output-log">
+        <div class="out-line out-system">// Click ▶ Run to execute</div>
+      </div>
+      <div id="stdin-row">
+        <span>$</span>
+        <input id="stdin-input" placeholder="stdin input..."/>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
